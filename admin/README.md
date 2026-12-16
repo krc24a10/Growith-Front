@@ -62,6 +62,8 @@ cd Growith-Front/admin
 # 4. backend を先に起動しておく（backend リポジトリの README.md の「開発環境のセットアップ」）
 ```
 
+- 開発環境全体（MySQL・nginx・Cognito）の作り方は [docs/環境構築手順書.md](../docs/環境構築手順書.md) を見てください。案では、管理者フロントの開発サーバーをポート 5174（**仮**）で起動し、nginx 経由で http://localhost:8000 から開きます。
+
 - **要確認**：ローカルで開く URL・ポート番号
 - **要確認**：ローカルでのログインの代わりの仕組み（Cognito を使えない場合。backend 側の未決事項と同じ）
 - **要確認**：利用者フロント・管理者フロント・backend を同じオリジンで動かすか（Cookie が `SameSite=Lax` なので、別オリジンにするとログインや CSRF の扱いが変わる）
