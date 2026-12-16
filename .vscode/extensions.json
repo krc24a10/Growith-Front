@@ -1,0 +1,13 @@
+{
+  // Growith-Front の開発で VS Code に入れる拡張機能（案 2026-12-16）
+  // VS Code でこのリポジトリを開くと「おすすめ」として出る。詳しくは docs/環境構築手順書.md の「2-1」
+  // フロントの技術（ESLint・Prettier などが要るか）は要確認。決まったらここに足す
+  "recommendations": [
+    // 開発環境の MySQL・nginx（Docker）を動かす・ログを見る
+    "ms-azuretools.vscode-containers",   // Container Tools
+
+    // あると便利
+    "EditorConfig.EditorConfig",         // 改行・インデントを班でそろえる（.editorconfig を置く場合）
+    "MS-CEINTL.vscode-language-pack-ja"  // VS Code を日本語表示に
+  ]
+}

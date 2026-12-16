@@ -20,6 +20,13 @@ cd Growith-Front/user    # 管理者フロントは admin
 
 起動方法・環境変数は、画面の技術が決まっていないため各フォルダの README で**要確認**としています。
 
+## 開発環境
+
+開発環境の作り方（Docker・MySQL・nginx・Cognito・VS Code の拡張機能など）は [docs/環境構築手順書.md](docs/環境構築手順書.md) にまとめています（下書き）。
+
+- ブラウザからは http://localhost:8000 の1つの URL に見えるようにし、nginx が `/api`・`/oauth2`・`/login/oauth2` を backend に、`/admin` を管理者フロントに、それ以外を利用者フロントに振り分ける案です。
+- VS Code でこのリポジトリを開くと、入れる拡張機能がおすすめとして出ます（`.vscode/extensions.json`）。
+
 ## 開発のルール（案）
 
 - ブランチ：`main`（動く状態を保つ）／作業は `feature/<機能ID>-<内容>`（例：`feature/F04-quarterly-apply`）
